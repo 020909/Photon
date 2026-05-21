@@ -1,0 +1,23 @@
+{
+  "name": "deadmans-switch",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch run index.ts",
+    "reset-heartbeat": "bun run scripts/reset-heartbeat.ts",
+    "dump-vault": "bun run scripts/dump-vault.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.9.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
+    "@photon-ai/imessage-kit": "^3.0.0"
+  }
+}
